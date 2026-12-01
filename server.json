@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.starbelo/mcp",
+  "title": "Starbelo",
+  "description": "Search real, sourced AI money cases, tools, guides, and prompts from Starbelo. Free, read-only.",
+  "version": "1.1.0",
+  "websiteUrl": "https://starbelo.com/mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.starbelo.com/mcp"
+    }
+  ]
+}
